@@ -1,0 +1,125 @@
+﻿## ============================================================
+## .gitignore for Visual Studio C++ project (DoomViewer)
+## ============================================================
+
+## ---------- Visual Studio 缓存 / 用户配置 ----------
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.opendb
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+
+## ---------- 构建输出目录 ----------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]uild[Ll]og.*
+
+## ---------- 编译/链接中间产物 ----------
+*.obj
+*.o
+*.lib
+*.a
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.ipch
+*.tlog
+*.tli
+*.tlh
+*.res
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db-shm
+*.VC.db-wal
+
+## ---------- 可执行文件 / 动态库 ----------
+*.exe
+*.dll
+*.so
+*.dylib
+
+## ---------- MSBuild ----------
+[Bb]uild/
+msbuild.log
+msbuild.err
+msbuild.wrn
+*.log
+*.tlog/
+*.recipe
+*.FileListAbsolute.txt
+*.lastbuildstate
+*.unsuccessfulbuild
+
+## ---------- Visual Studio 自动生成 ----------
+ipch/
+*.opensdf
+*.sdf
+*.vspx
+*.vssscc
+*.vsp
+*.psess
+*.vcxproj.filters.user
+
+## ---------- ReSharper / Rider ----------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+## ---------- 其他常见缓存 ----------
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+## ---------- 调试 / 诊断 ----------
+*.dmp
+*.mdmp
+
+## ---------- NuGet ----------
+*.nupkg
+packages/
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## ---------- CMake (以备将来) ----------
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeScripts/
+CTestTestfile.cmake
+_deps/
+
+## ---------- 项目专属 ----------
+## DOOM 资源文件（WAD），通常体积大且有版权，不建议入库
+*.WAD
+*.wad
+
